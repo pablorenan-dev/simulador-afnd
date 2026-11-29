@@ -1,0 +1,14 @@
+{
+  "alfabeto": ["0", "1"],
+  "estados": ["q0", "q1", "q2", "q3"],
+  "estadoInicial": "q0",
+  "estadosFinais": ["q3"],
+  "transicoes": [
+    { "origem": "q0", "simbolo": "0", "destinos": ["q0"] },
+    { "origem": "q0", "simbolo": "1", "destinos": ["q0", "q1"] },
+    { "origem": "q1", "simbolo": "0", "destinos": ["q2"] },
+    { "origem": "q1", "simbolo": "1", "destinos": ["q2"] },
+    { "origem": "q2", "simbolo": "0", "destinos": ["q3"] },
+    { "origem": "q2", "simbolo": "1", "destinos": ["q3"] }
+  ]
+}
