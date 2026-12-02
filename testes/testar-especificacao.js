@@ -195,6 +195,28 @@ if (chaves !== null) {
     motor.RESULTADO_REJEITADA);
 }
 
+console.log("\nExemplo: placa de carro (exemplos/placa-de-carro.json)");
+const placa = abrirExemplo("placa-de-carro.json");
+if (placa !== null) {
+  conferirSentencas(placa,
+    ["ABC1234", "IXL0000", "ZZZ9999", "ABC1D23", "RIO2A18", "BRA0S17"],
+    motor.RESULTADO_ACEITA);
+  conferirSentencas(placa,
+    ["", "ABC", "ABC123", "ABC12345", "AB1C234", "1ABC234", "ABCD123", "ABC1DE3", "ABC1D2E", "ABC1D234"],
+    motor.RESULTADO_REJEITADA);
+}
+
+console.log("\nExemplo: 3º símbolo do fim é 1 (exemplos/terceiro-do-fim-e-1.json)");
+const terceiro = abrirExemplo("terceiro-do-fim-e-1.json");
+if (terceiro !== null) {
+  conferirSentencas(terceiro,
+    ["100", "111", "0100", "1101", "00111", "110100"],
+    motor.RESULTADO_ACEITA);
+  conferirSentencas(terceiro,
+    ["", "1", "10", "011", "000", "1011", "10011", "110001"],
+    motor.RESULTADO_REJEITADA);
+}
+
 
 console.log("\nAprovados: " + aprovados + "  Reprovados: " + reprovados);
 
